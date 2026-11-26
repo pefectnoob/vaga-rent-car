@@ -1,0 +1,117 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > footer {
+  margin-top: auto !important;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #ff9800 !important;
+}
+
+.navbar-brand span {
+  color: #0d6efd;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.top-bar {
+  background-color: #f8f9fa;
+  font-size: 0.9rem;
+  padding: 8px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.hero-banner {
+  position: relative;
+  height: 55vh;
+  min-height: 380px;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.hero-banner-content {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  padding: 0 15px;
+}
+
+.hero-banner-content h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+@media (min-width: 768px) {
+  .hero-banner-content h1 {
+    font-size: 3.2rem;
+  }
+}
+
+.booking-widget {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: relative;
+  margin-top: 20px;
+  z-index: 10;
+}
+
+@media (min-width: 992px) {
+  .booking-widget {
+    margin-top: -50px;
+  }
+}
+
+.company-info {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eaeaea;
+  padding: 20px 0;
+}
+
+@media (min-width: 768px) {
+  .border-end-md {
+    border-right: 1px solid #dee2e6;
+  }
+  .border-start-md {
+    border-left: 1px solid #dee2e6;
+  }
+}
+
+.reassurance-section {
+  padding: 40px 0;
+}
+
+.reassurance-icon {
+  font-size: 2rem;
+  color: #0d6efd;
+}
+
+.card {
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
